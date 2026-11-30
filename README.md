@@ -1301,4 +1301,23 @@ nu wel link naar basketbal?
 nu wel???
 
 </details>
+
+<details>
+<summary>30-11-2026 12:29:36 (UTC+01:00) | Run | 199700-EC | 2 gewijzigde bestanden (+1/−24)</summary>
+
+- **Uitgevoerd door:** 199700-EC
+- **Branch:** main
+- **Websitebestanden na deze actie:** 9
+- **Vorige opgeslagen versie:** [b0b19d63cb07d4ba1e378afeddc2061cfc039c65](https://github.com/199700-EC/html-weekopdracht-2-bouwen/commit/b0b19d63cb07d4ba1e378afeddc2061cfc039c65)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| basketballen.html | Verwijderd | 0 | 23 |
+| index.html | Aangepast | 1 | 1 |
+
+**Verwachting voor Run**
+
+werkt het nog steeds
+
+</details>
 <!-- arhc-weblab:log:end -->
