@@ -1265,4 +1265,22 @@ Geen websitebestanden gewijzigd.
 ,
 
 </details>
+
+<details>
+<summary>30-11-2026 12:24:09 (UTC+01:00) | Run | 199700-EC | 1 gewijzigde bestanden (+1/−0)</summary>
+
+- **Uitgevoerd door:** 199700-EC
+- **Branch:** main
+- **Websitebestanden na deze actie:** 10
+- **Vorige opgeslagen versie:** [3e247e659a88f492ea05bdbb12610c8cb395f64d](https://github.com/199700-EC/html-weekopdracht-2-bouwen/commit/3e247e659a88f492ea05bdbb12610c8cb395f64d)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| index.html | Aangepast | 1 | 0 |
+
+**Verwachting voor Run**
+
+nu wel link naar basketbal?
+
+</details>
 <!-- arhc-weblab:log:end -->
