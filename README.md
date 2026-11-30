@@ -1230,4 +1230,23 @@ Geen websitebestanden gewijzigd.
 Ander lettertype?
 
 </details>
+
+<details>
+<summary>30-11-2026 12:17:05 (UTC+01:00) | Run | 199700-EC | 2 gewijzigde bestanden (+9/−3)</summary>
+
+- **Uitgevoerd door:** 199700-EC
+- **Branch:** main
+- **Websitebestanden na deze actie:** 10
+- **Vorige opgeslagen versie:** [65a6f0913df040c1452179cf6cc5bae40f286fa6](https://github.com/199700-EC/html-weekopdracht-2-bouwen/commit/65a6f0913df040c1452179cf6cc5bae40f286fa6)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| basketballen.html | Aangepast | 8 | 2 |
+| style.css | Aangepast | 1 | 1 |
+
+**Verwachting voor Run**
+
+EVen kijken of de basketbal pagina werkt
+
+</details>
 <!-- arhc-weblab:log:end -->
