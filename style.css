@@ -9,18 +9,4 @@ table {
 }
 
 
-nav ul li {
-  list-style-type: none;
-  display: inline;
-  margin-right: 0px;
-  margin-left: 0px;
-  width: 100px;
-  background-color: #c6f3ee;
-}
 
-li a {
-  display: block;
-  color: black;
-  padding: 8px 16px;
-  text-decoration: none;
-}
