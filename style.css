@@ -55,5 +55,9 @@ a:visited {
 }
 
 a:hover {
+  color: #a300cc; 
+}
+
+a:active {
   color: #cc00aa; 
 }
