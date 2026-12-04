@@ -13,12 +13,13 @@ nav {
 
   display: flex;
   align-items: right;
+  justify-content: flex-end;
 }
 
 .logo {
   font-size: 1.8 rem;
   font-weight: 700;
-  color: #821673;
+  color: #630257;
   letter-spacing: 1px;
 }
 
@@ -32,7 +33,7 @@ nav {
   position: relative;
   font-size: 1.05 rem;
   font-weight: 500;
-  color: #f6d8fd;
+  color: #5e0883;
 }
 
 .nav-links li a:hover {
@@ -47,7 +48,7 @@ table {
 
 
 a:link {
-  color: #99008a;
+  color: #82016d;
 }
 
 a:visited {
