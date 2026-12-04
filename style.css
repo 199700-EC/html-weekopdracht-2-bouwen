@@ -12,8 +12,28 @@ body {
 nav {
   width: 100%;
   padding: 1rem 5%;
-  background:  #640188c8;
+  background:  #72029baa;
   margin-bottom: 2rem;
+}
+
+.logo {
+  font-size: 1.8 rem;
+  font-weight: 700;
+  color: #4b0041;
+  letter-spacing: 1px;
+}
+
+.nav-links { 
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links li a {
+  position: relative;
+  font-size: 1.05 rem;
+  font-weight: 500;
+  color: #fbafeb5f;
 }
 
 table {
