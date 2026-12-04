@@ -1778,4 +1778,22 @@ misschien de balk wat smaller?
 nav-balk terug naar links + opmaak op alle pagina's
 
 </details>
+
+<details>
+<summary>04-12-2026 14:36:55 (UTC+01:00) | Run | 199700-EC | 1 gewijzigde bestanden (+1/−0)</summary>
+
+- **Uitgevoerd door:** 199700-EC
+- **Branch:** main
+- **Websitebestanden na deze actie:** 10
+- **Vorige opgeslagen versie:** [1492d2a5b0afbdb9c2f7fe2f8f89f36e5cf33305](https://github.com/199700-EC/html-weekopdracht-2-bouwen/commit/1492d2a5b0afbdb9c2f7fe2f8f89f36e5cf33305)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| meer-info.html | Aangepast | 1 | 0 |
+
+**Verwachting voor Run**
+
+even kijken
+
+</details>
 <!-- arhc-weblab:log:end -->
