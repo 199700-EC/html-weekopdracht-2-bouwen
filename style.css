@@ -2,13 +2,13 @@
 body {
   font-family: "Poppins", sans-serif;
   background: #fbafeb5f;
-  color: #1d0061;
+  color: #5e0883;
 }
 
 nav {
   width: 100%;
   padding: 1rem 5%;
-  background:  #bc64dcc3;
+  background:  #bc64dca0;
   margin-bottom: 2rem;
 
   display: flex;
@@ -18,7 +18,7 @@ nav {
 .logo {
   font-size: 1.8 rem;
   font-weight: 700;
-  color: #4b0041;
+  color: #821673;
   letter-spacing: 1px;
 }
 
@@ -32,11 +32,11 @@ nav {
   position: relative;
   font-size: 1.05 rem;
   font-weight: 500;
-  color: #fdd8f5;
+  color: #f6d8fd;
 }
 
 .nav-links li a:hover {
-  color: #afd1fb;
+  color: #cfaffb;
 }
 
 table {
