@@ -8,7 +8,7 @@ body {
 nav {
   width: 100%;
   padding: 1rem 5%;
-  background:  #f2cfffaa;
+  background:  #be65de;
   margin-bottom: 2rem;
 
   display: flex;
@@ -32,7 +32,7 @@ nav {
   position: relative;
   font-size: 1.05 rem;
   font-weight: 500;
-  color: #fbafeb5f;
+  color: #fbafea4d;
 }
 
 .nav-links li a:hover {
