@@ -44,3 +44,16 @@ table {
 }
 
 
+
+
+a:link {
+  color: #99008a;
+}
+
+a:visited {
+  color: #8b1a5c; 
+}
+
+a:hover {
+  color: #cc00aa; 
+}

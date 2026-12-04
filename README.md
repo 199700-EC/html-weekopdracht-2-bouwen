@@ -1685,4 +1685,22 @@ nu wel op de goede manier
 nu beter
 
 </details>
+
+<details>
+<summary>04-12-2026 12:27:40 (UTC+01:00) | Run | 199700-EC | 1 gewijzigde bestanden (+13/−0)</summary>
+
+- **Uitgevoerd door:** 199700-EC
+- **Branch:** main
+- **Websitebestanden na deze actie:** 10
+- **Vorige opgeslagen versie:** [6b91be11eda91d9243d5112f45c810be85156ab1](https://github.com/199700-EC/html-weekopdracht-2-bouwen/commit/6b91be11eda91d9243d5112f45c810be85156ab1)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| style.css | Aangepast | 13 | 0 |
+
+**Verwachting voor Run**
+
+linkjes mooiere kleur
+
+</details>
 <!-- arhc-weblab:log:end -->
