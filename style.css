@@ -14,6 +14,9 @@ nav {
   padding: 1rem 5%;
   background:  #72029baa;
   margin-bottom: 2rem;
+
+  display: flex;
+  align-items: right;
 }
 
 .logo {
@@ -34,6 +37,10 @@ nav {
   font-size: 1.05 rem;
   font-weight: 500;
   color: #fbafeb5f;
+}
+
+.nav-links li a:hover {
+  color: #afd1fb;
 }
 
 table {
