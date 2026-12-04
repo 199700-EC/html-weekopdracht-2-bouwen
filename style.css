@@ -7,20 +7,19 @@ body {
 table {
   width: 100%;
 }
-
-ul {
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
-  width: 200px;
-  background-color: #f1f1f1;
+header {
+  width: 100%;
+  height: 100px;
+  background:#000000;
+  position: fixed;
 }
-
-li a {
-  display: block;
-  color: black;
-  padding: 8px 16px;
-  text-decoration: none;
+nav { 
+  float: right;
+  line-height: 100px;
+}
+nav a:hover{
+  background: #fff;
+  color: #000000;
 }
 
 
