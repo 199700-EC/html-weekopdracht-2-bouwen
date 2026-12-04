@@ -1499,4 +1499,26 @@ nu?
 nav bovenaan
 
 </details>
+
+<details>
+<summary>04-12-2026 11:30:18 (UTC+01:00) | Run | 199700-EC | 5 gewijzigde bestanden (+17/−3)</summary>
+
+- **Uitgevoerd door:** 199700-EC
+- **Branch:** main
+- **Websitebestanden na deze actie:** 10
+- **Vorige opgeslagen versie:** [594bd75d129076ad4509d89e4b68878d7cf26653](https://github.com/199700-EC/html-weekopdracht-2-bouwen/commit/594bd75d129076ad4509d89e4b68878d7cf26653)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| basketballen.html | Aangepast | 1 | 1 |
+| glasblazen.html | Aangepast | 1 | 0 |
+| index.html | Aangepast | 0 | 2 |
+| style.css | Aangepast | 14 | 0 |
+| zeemeerminzwemmen.html | Aangepast | 1 | 0 |
+
+**Verwachting voor Run**
+
+is dit een beter navigatiemenu?
+
+</details>
 <!-- arhc-weblab:log:end -->
