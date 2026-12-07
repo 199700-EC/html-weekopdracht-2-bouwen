@@ -1972,4 +1972,22 @@ kleine dingetjes aanpassen (nav-balk, afbeeldingen, kleuren) - testen en fixen
 kleine dingetjes aanpassen (nav-balk, afbeeldingen, kleuren) - testen en fixen
 
 </details>
+
+<details>
+<summary>07-12-2026 11:54:36 (UTC+01:00) | Run | 199700-EC | 1 gewijzigde bestanden (+5/−3)</summary>
+
+- **Uitgevoerd door:** 199700-EC
+- **Branch:** main
+- **Websitebestanden na deze actie:** 10
+- **Vorige opgeslagen versie:** [daa4a40130b6b53ad3d14647faf764e73a5f3e4a](https://github.com/199700-EC/html-weekopdracht-2-bouwen/commit/daa4a40130b6b53ad3d14647faf764e73a5f3e4a)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| basketballen.html | Aangepast | 5 | 3 |
+
+**Verwachting voor Run**
+
+kleine dingetjes aanpassen (nav-balk, afbeeldingen, kleuren) - testen en fixen
+
+</details>
 <!-- arhc-weblab:log:end -->
