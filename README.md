@@ -1834,4 +1834,26 @@ Geen websitebestanden gewijzigd.
 even kijken wat ik ook alweer heb
 
 </details>
+
+<details>
+<summary>07-12-2026 11:21:38 (UTC+01:00) | Run | 199700-EC | 3 gewijzigde bestanden (+1/−1; 2 binair)</summary>
+
+- **Uitgevoerd door:** 199700-EC
+- **Branch:** main
+- **Websitebestanden na deze actie:** 10
+- **Vorige opgeslagen versie:** [5762fe85d3c6e65d23a3a056b7d681c5a12f6891](https://github.com/199700-EC/html-weekopdracht-2-bouwen/commit/5762fe85d3c6e65d23a3a056b7d681c5a12f6891)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| index.html | Aangepast | 1 | 1 |
+| zeemeermin-zwemmen.png | Verwijderd (binair) | — | — |
+| Zeemeerminzwemmen-beter-plaatje.jpg | Nieuw (binair) | — | — |
+
+Binaire bestanden hebben geen regelverschil; — betekent niet van toepassing.
+
+**Verwachting voor Run**
+
+plaatje veranderen- testen en fixen
+
+</details>
 <!-- arhc-weblab:log:end -->
