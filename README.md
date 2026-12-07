@@ -1856,4 +1856,25 @@ Binaire bestanden hebben geen regelverschil; — betekent niet van toepassing.
 plaatje veranderen- testen en fixen
 
 </details>
+
+<details>
+<summary>07-12-2026 11:30:28 (UTC+01:00) | Run | 199700-EC | 4 gewijzigde bestanden (+6/−5)</summary>
+
+- **Uitgevoerd door:** 199700-EC
+- **Branch:** main
+- **Websitebestanden na deze actie:** 10
+- **Vorige opgeslagen versie:** [9da55574a6495ce0ddca3d0639a8991fd3ce919e](https://github.com/199700-EC/html-weekopdracht-2-bouwen/commit/9da55574a6495ce0ddca3d0639a8991fd3ce919e)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| basketballen.html | Aangepast | 3 | 1 |
+| glasblazen.html | Aangepast | 1 | 1 |
+| style.css | Aangepast | 1 | 1 |
+| zeemeerminzwemmen.html | Aangepast | 1 | 2 |
+
+**Verwachting voor Run**
+
+kleine dingetjes aanpassen (nav-balk, afbeeldingen, kleuren)
+
+</details>
 <!-- arhc-weblab:log:end -->
