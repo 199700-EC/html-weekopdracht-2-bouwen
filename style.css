@@ -44,7 +44,9 @@ table {
   width: 80%;
 }
 
-
+.foto-links {
+  text-decoration: none;
+}
 
 
 a:link {
