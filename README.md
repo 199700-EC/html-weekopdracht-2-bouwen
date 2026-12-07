@@ -1877,4 +1877,23 @@ plaatje veranderen- testen en fixen
 kleine dingetjes aanpassen (nav-balk, afbeeldingen, kleuren)
 
 </details>
+
+<details>
+<summary>07-12-2026 11:42:55 (UTC+01:00) | Run | 199700-EC | 2 gewijzigde bestanden (+4/−3)</summary>
+
+- **Uitgevoerd door:** 199700-EC
+- **Branch:** main
+- **Websitebestanden na deze actie:** 10
+- **Vorige opgeslagen versie:** [6c5fc7444e9785bcffe6ca7042d7331a5180c40a](https://github.com/199700-EC/html-weekopdracht-2-bouwen/commit/6c5fc7444e9785bcffe6ca7042d7331a5180c40a)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| basketballen.html | Aangepast | 1 | 1 |
+| style.css | Aangepast | 3 | 2 |
+
+**Verwachting voor Run**
+
+kleine dingetjes aanpassen (nav-balk, afbeeldingen, kleuren) - testen en fixen
+
+</details>
 <!-- arhc-weblab:log:end -->
