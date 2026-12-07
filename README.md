@@ -2082,4 +2082,26 @@ kleine dingetjes aanpassen (nav-balk, afbeeldingen, kleuren) - testen en fixen
 kleine dingetjes aanpassen (nav-balk, afbeeldingen, kleuren) - testen en fixen
 
 </details>
+
+<details>
+<summary>07-12-2026 12:47:53 (UTC+01:00) | Run | 199700-EC | 5 gewijzigde bestanden (+15/−3)</summary>
+
+- **Uitgevoerd door:** 199700-EC
+- **Branch:** main
+- **Websitebestanden na deze actie:** 10
+- **Vorige opgeslagen versie:** [feef10fe80be86dd1691b3d99d070e16d6a156a8](https://github.com/199700-EC/html-weekopdracht-2-bouwen/commit/feef10fe80be86dd1691b3d99d070e16d6a156a8)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| basketballen.html | Aangepast | 1 | 0 |
+| glasblazen.html | Aangepast | 1 | 0 |
+| index.html | Aangepast | 1 | 0 |
+| meer-info.html | Aangepast | 11 | 3 |
+| zeemeerminzwemmen.html | Aangepast | 1 | 0 |
+
+**Verwachting voor Run**
+
+Wat bij de meer-info pagina zetten
+
+</details>
 <!-- arhc-weblab:log:end -->
